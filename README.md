@@ -1,6 +1,4 @@
-# IC2-Clustering
-
-**Unsupervised Machine Learning for User Engagement Pattern Discovery in Online Job Platforms**
+# IC2-Clustering Unsupervised Machine Learning for User Engagement Pattern Discovery in Online Job Platforms
 
 By clustering candidate interaction data — such as saved vacancies, applications, and activity timing — we can uncover hidden **engagement patterns** that explain how users behave on the platform.  
 This helps recruitment teams understand **which candidates are active job seekers vs. passive browsers**, enabling better personalization, smarter campaign targeting, and more efficient employer matching.
